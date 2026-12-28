@@ -1,6 +1,6 @@
 /* Les quatre couleurs reprennent les paires d'un câble réseau RJ45 (norme T568B) :
    chaque projet a la sienne. */
-@font-face { font-family: "Archivo"; src: url("../fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: "Archivo"; src: url("archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
 
 :root {
   --ink: #16202b; --soft: #4d5a67; --line: #d3dae0; --bg: #fff; --tint: #f1f4f6;

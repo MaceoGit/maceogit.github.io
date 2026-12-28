@@ -5,8 +5,8 @@ Site statique en HTML et CSS, sans installation ni dépendance. Ouvrir `index.ht
 ## Compléter le site
 
 1. Chercher `À compléter` dans tous les fichiers `.html`. Chaque passage est surligné en jaune sur le site : remplacer toute la balise `<mark class="todo">...</mark>`.
-2. Le CV est dans `documents/cv-maceo.pdf`. Pour le changer, garder le même nom de fichier.
-3. Mettre les captures dans `images/`. Remplacer chaque `<div class="slot">...</div>` par `<img src="images/nom.png" alt="description">`.
+2. Le CV est dans `cv-maceo.pdf`. Pour le changer, garder le même nom de fichier.
+3. Mettre les captures à côté de `index.html`. Remplacer chaque `<div class="slot">...</div>` par `<img src="nom.png" alt="description">`.
 
 ## Mettre en ligne avec GitHub Pages
 
