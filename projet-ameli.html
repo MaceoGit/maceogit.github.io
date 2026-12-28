@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Données ouvertes de l'Assurance Maladie, un projet de Macéo Bodilis</title>
+  <meta name="description" content="Rendre lisibles, dans une application web, les données publiques de data.ameli.fr.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="blue">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="pairs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header class="top">
+    <a class="name" href="index.html">Macéo Bodilis</a>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Présentation</a></li>
+        <li><a href="parcours.html">Parcours et CV</a></li>
+        <li><a href="realisations.html" aria-current="page">Réalisations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenu">
+
+    <p class="back"><a href="realisations.html">Toutes les réalisations</a></p>
+    <h1>Données ouvertes de l'Assurance Maladie</h1>
+    <p class="lead">Rendre lisibles, dans une application web, les données publiques de data.ameli.fr.</p>
+    <div class="split">
+      <dl class="facts">
+        <div><dt>Cadre</dt><dd>SAE 2.01, 1<sup>re</sup> année, UPEC</dd></div>
+        <div><dt>Période</dt><dd>2025-2026</dd></div>
+        <div><dt>Mon rôle</dt><dd>Page des prescriptions, tests du service d'accès à l'API</dd></div>
+        <div><dt>Technologies</dt><dd>Python, Flask, MySQL, API data.ameli.fr, pytest</dd></div>
+      </dl>
+      <article>
+
+        <h2>Le contexte</h2>
+        <p>L'Assurance Maladie publie de nombreuses données sur les soins en France, mais sous une forme difficile à exploiter pour le grand public. L'objectif de cette SAE était de développer une application web capable d'interroger ces données, de les stocker et de les présenter clairement.</p>
+
+        <h2>Ce que j'ai réalisé</h2>
+        <ul>
+          <li><strong>La page des prescriptions.</strong> Elle réunit des filtres dynamiques, des graphiques et des tableaux de données.</li>
+          <li><strong>Les tests d'intégration.</strong> Avec pytest, j'ai vérifié le service qui interroge l'API : effectifs, évolution des prescriptions et données sur les médecins et leurs patients.</li>
+          <li><strong>La présentation orale.</strong> J'y ai expliqué le fonctionnement de ce service d'accès à l'API.</li>
+        </ul>
+
+        <h2>La principale difficulté</h2>
+        <p>Ma page affichait des résultats faux ou vides sans signaler d'erreur claire. J'ai fini par trouver deux causes dans les requêtes : des moyennes calculées sans nom de colonne, que le reste du code ne pouvait donc pas retrouver, et des guillemets mal placés autour de l'année dans les filtres.</p>
+        <p>J'ai appris à isoler un problème étape par étape : d'abord la requête seule, puis la réponse reçue et enfin l'affichage.</p>
+
+        <h2>Les compétences développées</h2>
+        <dl class="comp">
+          <div><dt>Réaliser une application</dt><dd>Construire une page complète, de la récupération des données à leur affichage.</dd></div>
+          <div><dt>Gérer des données</dt><dd>Interroger une API publique, écrire des requêtes d'agrégation et choisir une représentation adaptée.</dd></div>
+          <div><dt>Tester</dt><dd>Écrire des tests automatisés et configurer un projet Python pour qu'ils se lancent partout.</dd></div>
+        </dl>
+
+        <h2>Les traces du projet</h2>
+        <figure class="trace">
+          <!-- Remplace la ligne suivante par : <img src="images/ameli-prescriptions.png" alt="description de l'image"> -->
+          <div class="slot"><mark class="todo">[À compléter : capture de la page des prescriptions, avec un filtre actif, dans images/ameli-prescriptions.png]</mark></div>
+          <figcaption>La page des prescriptions, que j'ai développée. Le filtre choisi met à jour à la fois le graphique et le tableau.</figcaption>
+        </figure>
+        <figure class="trace">
+          <!-- Remplace la ligne suivante par : <img src="images/ameli-tests.png" alt="description de l'image"> -->
+          <div class="slot"><mark class="todo">[À compléter : capture du terminal après l'exécution de pytest, dans images/ameli-tests.png]</mark></div>
+          <figcaption>Le résultat des tests du service d'accès à l'API. Ils permettent de repérer rapidement une régression après une modification.</figcaption>
+        </figure>
+
+        <h2>Mon bilan</h2>
+        <p>Ce projet m'a fait comprendre l'intérêt des tests : ils demandent du temps au départ, mais ils évitent de tout revérifier à la main ensuite.</p>
+      </article>
+    </div>
+    <p class="next">Projet suivant : <a href="projet-ctf.html">Plateforme de CTF</a></p>
+  </main>
+  <footer>
+    <p>Macéo Bodilis, étudiant en 2<sup>e</sup> année de BUT Informatique à l'IUT de Montpellier</p>
+    <p><a href="contact.html">Me contacter</a></p>
+  </footer>
+</body>
+</html>

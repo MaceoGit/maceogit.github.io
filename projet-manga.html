@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boutique de mangas, un projet de Macéo Bodilis</title>
+  <meta name="description" content="Développer en PHP, sans framework, un site de vente de mangas au tome.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="green">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="pairs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header class="top">
+    <a class="name" href="index.html">Macéo Bodilis</a>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Présentation</a></li>
+        <li><a href="parcours.html">Parcours et CV</a></li>
+        <li><a href="realisations.html" aria-current="page">Réalisations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenu">
+
+    <p class="back"><a href="realisations.html">Toutes les réalisations</a></p>
+    <h1>Boutique de mangas</h1>
+    <p class="lead">Développer en PHP, sans framework, un site de vente de mangas au tome.</p>
+    <div class="split">
+      <dl class="facts">
+        <div><dt>Cadre</dt><dd>Projet de développement web (R3.01), 2<sup>e</sup> année</dd></div>
+        <div><dt>Période</dt><dd>Semestre 3, 2026-2027</dd></div>
+        <div><dt>Mon rôle</dt><dd>Comptes utilisateurs et validation des e-mails</dd></div>
+        <div><dt>Technologies</dt><dd>PHP, architecture MVC, MariaDB, HTML, CSS, Git</dd></div>
+      </dl>
+      <article>
+
+        <h2>Le contexte</h2>
+        <p>Ce projet conclut le module de développement web du troisième semestre. Nous avons choisi une boutique en ligne : un visiteur parcourt les mangas, remplit son panier et passe commande, tandis qu'un administrateur gère le catalogue.</p>
+        <p>Nous n'utilisons pas de framework. Cette contrainte oblige à comprendre ce que des outils comme Symfony ou Laravel font d'habitude à notre place.</p>
+
+        <h2>Ce que j'ai réalisé</h2>
+        <ul>
+          <li><strong>La gestion du compte.</strong> Un utilisateur peut consulter, modifier et supprimer son compte.</li>
+          <li><strong>La validation de l'adresse e-mail.</strong> À l'inscription, un code à usage unique est associé à l'adresse. Tant que celle-ci n'est pas confirmée, la connexion est refusée.</li>
+          <li><strong>Une structure commune.</strong> Le projet suit le modèle MVC : les contrôleurs reçoivent les requêtes, les modèles dialoguent avec la base et les vues affichent le résultat. Chacun peut ainsi avancer sur sa partie.</li>
+        </ul>
+
+        <h2>La principale difficulté</h2>
+        <p>Une fonction qui paraît simple, comme changer d'adresse e-mail, cache plusieurs cas. Il faut garder l'ancienne adresse tant que la nouvelle n'est pas confirmée, vérifier que la demande vient bien du titulaire du compte et prévoir les liens invalides. Nous avons donc séparé, dans la base, l'adresse validée de l'adresse en attente.</p>
+
+        <h2>Les compétences développées</h2>
+        <dl class="comp">
+          <div><dt>Réaliser une application</dt><dd>Organiser un projet PHP en couches et comprendre le trajet complet d'une requête.</dd></div>
+          <div><dt>Gérer des données</dt><dd>Utiliser une base relationnelle qui relie mangas, genres, utilisateurs et commandes.</dd></div>
+          <div><dt>Sécuriser</dt><dd>Hacher les mots de passe, contrôler les droits d'accès et ne jamais faire confiance aux données reçues.</dd></div>
+        </dl>
+
+        <h2>Les traces du projet</h2>
+        <figure class="trace">
+          <!-- Remplace la ligne suivante par : <img src="images/manga-accueil.png" alt="description de l'image"> -->
+          <div class="slot"><mark class="todo">[À compléter : capture de la page d'accueil, dans images/manga-accueil.png]</mark></div>
+          <figcaption>La page d'accueil de la boutique. Chaque carte présente la couverture, l'auteur, le prix et le stock du manga.</figcaption>
+        </figure>
+        <figure class="trace">
+          <!-- Remplace la ligne suivante par : <img src="images/manga-validation.png" alt="description de l'image"> -->
+          <div class="slot"><mark class="todo">[À compléter : capture du code ou de l'e-mail de validation, dans images/manga-validation.png]</mark></div>
+          <figcaption>La validation de l'adresse e-mail, dont j'étais responsable. Le lien reçu contient le code à usage unique qui active le compte.</figcaption>
+        </figure>
+
+        <h2>Mon bilan</h2>
+        <p>Ce projet m'a appris à me repérer dans une base de code partagée et à respecter une architecture décidée en commun. Il m'a aussi montré l'importance de la sécurité, même dans des fonctions aussi courantes qu'une inscription.</p>
+      </article>
+    </div>
+    <p class="next">Projet suivant : <a href="projet-ameli.html">Données ouvertes de l'Assurance Maladie</a></p>
+  </main>
+  <footer>
+    <p>Macéo Bodilis, étudiant en 2<sup>e</sup> année de BUT Informatique à l'IUT de Montpellier</p>
+    <p><a href="contact.html">Me contacter</a></p>
+  </footer>
+</body>
+</html>

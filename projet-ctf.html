@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plateforme de CTF, un projet de Macéo Bodilis</title>
+  <meta name="description" content="Créer et héberger une compétition de cybersécurité dans laquelle des équipes résolvent des défis pour trouver des « flags ».">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="orange">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="pairs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header class="top">
+    <a class="name" href="index.html">Macéo Bodilis</a>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Présentation</a></li>
+        <li><a href="parcours.html">Parcours et CV</a></li>
+        <li><a href="realisations.html" aria-current="page">Réalisations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenu">
+
+    <p class="back"><a href="realisations.html">Toutes les réalisations</a></p>
+    <h1>Plateforme de CTF</h1>
+    <p class="lead">Créer et héberger une compétition de cybersécurité dans laquelle des équipes résolvent des défis pour trouver des « flags ».</p>
+    <div class="split">
+      <dl class="facts">
+        <div><dt>Cadre</dt><dd>SAE de 2<sup>e</sup> année</dd></div>
+        <div><dt>Période</dt><dd>Depuis le 15 septembre 2026</dd></div>
+        <div><dt>Équipe</dt><dd>5 étudiants</dd></div>
+        <div><dt>Mon rôle</dt><dd>Hébergement, création de défis, traduction, notifications</dd></div>
+        <div><dt>Technologies</dt><dd>CTFd, Docker, Chall-Manager, Linux, Python, C, Git</dd></div>
+        <div><dt>En ligne</dt><dd><a href="https://ctf-eq2.yggame.fr/">ctf-eq2.yggame.fr</a></dd></div>
+      </dl>
+      <article>
+
+        <h2>Le contexte</h2>
+        <p>Un CTF, pour <span lang="en">Capture The Flag</span>, est un jeu de sécurité informatique : chaque défi cache un code secret que les joueurs doivent retrouver. Notre SAE consiste à proposer une telle plateforme, accessible en ligne et utilisable par plusieurs équipes en même temps.</p>
+        <p>Nous sommes partis de CTFd, un logiciel libre conçu pour cet usage. Il nous restait à l'héberger, à l'adapter et surtout à concevoir les défis.</p>
+
+        <h2>Ce que j'ai réalisé</h2>
+        <ul>
+          <li><strong>L'hébergement.</strong> La plateforme fonctionne dans des conteneurs Docker sur un serveur distant. Je travaille actuellement sur sa fiabilité : saturation des ressources, redémarrage des services et tests de fonctionnement.</li>
+          <li><strong>Des défis variés.</strong> J'ai conçu des défis sur Linux, sur la programmation réseau en C et sur les mathématiques, dont les probabilités.</li>
+          <li><strong>Une instance par équipe.</strong> Avec Chall-Manager, chaque équipe reçoit son propre conteneur et son propre flag. Partager la réponse avec une autre équipe ne sert donc à rien.</li>
+          <li><strong>L'interface en deux langues.</strong> Flask-Babel traduit les textes du thème, et LibreTranslate, installé sur notre serveur, s'occupe du contenu des défis.</li>
+          <li><strong>Des notifications Discord.</strong> Un message est publié sur notre serveur Discord dès qu'un défi est résolu.</li>
+        </ul>
+
+        <h2>La principale difficulté</h2>
+        <p>À un moment, mes coéquipiers ne voyaient plus mes mises à jour, notamment la traduction. J'avais modifié le thème directement sur le serveur, et cette version s'était éloignée de celle du dépôt Git commun. Il a fallu comparer les deux, puis réunir les changements dans le dépôt.</p>
+        <p>J'en retiens une règle simple : le serveur doit recevoir le code du dépôt, et jamais l'inverse.</p>
+
+        <h2>Les compétences développées</h2>
+        <dl class="comp">
+          <div><dt>Administrer des systèmes</dt><dd>Déployer des services dans des conteneurs, les isoler les uns des autres et surveiller un serveur exposé sur Internet.</dd></div>
+          <div><dt>Réaliser une application</dt><dd>Étendre un logiciel existant sans le casser, ce qui oblige à lire sa documentation et son code.</dd></div>
+          <div><dt>Travailler en équipe</dt><dd>Partager un dépôt, documenter mes défis et rendre mon travail utilisable par les autres.</dd></div>
+        </dl>
+
+        <h2>Les traces du projet</h2>
+        <figure class="trace">
+          <!-- Remplace la ligne suivante par : <img src="images/ctf-defis.png" alt="description de l'image"> -->
+          <div class="slot"><mark class="todo">[À compléter : capture de la page des défis, dans images/ctf-defis.png]</mark></div>
+          <figcaption>La page des défis de la plateforme. Ils sont classés par catégorie, et leurs titres comme leurs descriptions existent en français et en anglais.</figcaption>
+        </figure>
+        <figure class="trace">
+          <!-- Remplace la ligne suivante par : <img src="images/ctf-discord.png" alt="description de l'image"> -->
+          <div class="slot"><mark class="todo">[À compléter : capture d'une notification Discord, dans images/ctf-discord.png]</mark></div>
+          <figcaption>Une notification envoyée après la résolution d'un défi. Elle montre que la plateforme communique bien avec un service extérieur.</figcaption>
+        </figure>
+
+        <h2>Mon bilan</h2>
+        <p>C'est le projet qui a confirmé mon intérêt pour les systèmes et les réseaux. J'y ai découvert qu'une application qui fonctionne sur mon ordinateur n'est que la moitié du travail : il faut ensuite qu'elle tienne en ligne, avec de vrais utilisateurs.</p>
+      </article>
+    </div>
+    <p class="next">Projet suivant : <a href="projet-manga.html">Boutique de mangas</a></p>
+  </main>
+  <footer>
+    <p>Macéo Bodilis, étudiant en 2<sup>e</sup> année de BUT Informatique à l'IUT de Montpellier</p>
+    <p><a href="contact.html">Me contacter</a></p>
+  </footer>
+</body>
+</html>
