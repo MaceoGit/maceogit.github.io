@@ -87,10 +87,6 @@ article li::marker { color: var(--wire); }
 .timeline li { display: grid; grid-template-columns: 12rem 1fr; gap: .25rem 1.5rem; padding: 1.25rem 0; border-top: 1px solid var(--line); }
 .timeline p { max-width: 42rem; margin: .3rem 0 0; }
 
-/* À supprimer quand tout est complété */
-.todo { background: #ffe58a; color: #3b2f00; padding: .05em .3em; border-radius: 2px; font-weight: 500; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.slot { display: grid; place-items: center; text-align: center; padding: 1.5rem; min-height: 13rem; border: 2px dashed #b9a24a; background: #fffaf0; }
-
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; padding-block: 1.5rem 2.5rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
 footer p { margin: 0; }
 
@@ -102,3 +98,7 @@ footer p { margin: 0; }
   .projects .meta { grid-column: 1; grid-row: auto; margin-top: .5rem; }
   nav ul { gap: 0 1.1rem; }
 }
+
+/* Aperçu du CV */
+.cv { display: block; max-width: 50rem; border: 1px solid var(--line); }
+.cv:hover { border-color: var(--wire); }
